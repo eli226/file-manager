@@ -611,7 +611,7 @@ int list(const char *path, int dir_first)
     }
     memcpy(pattern, pos, len_pattern);
     pattern[len_pattern] = '\0';
-
+    
     const char *tail = slash ? (slash + 1) : NULL;
 
     for (Node *child = base->children; child; child = child->neighbor)
@@ -632,10 +632,6 @@ int list(const char *path, int dir_first)
             {
                 printPath(prepath, child->name);
                 printf("\n\n");
-            }
-            else
-            {
-                printf("%s\n\n", path);
             }
         }
         else
